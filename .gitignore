@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+finops_mock.db
+postgres_data/
+.DS_Store
